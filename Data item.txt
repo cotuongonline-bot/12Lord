@@ -34,3 +34,8 @@
 900033 - Hộp Quà Noel Đặc Biệt
 900034 - Xương Rồng
 900035 - Tẩy Tủy Đan
+900036 - Tất, vớ giáng sinh
+900037 - Bông Tuyết
+900038 - Kẹo giáng sinh
+900039 - Hộp Quà Bang Hội
+900040 - Hộp Quà Danh Vọng
