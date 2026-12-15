@@ -39,3 +39,47 @@
 900038 - Kẹo giáng sinh
 900039 - Hộp Quà Bang Hội
 900040 - Hộp Quà Danh Vọng
+900041 - Bánh Chưng
+900042 - Bánh Tét
+900043 - Mảnh Bí 1
+900044 - Mảnh Bí 2
+900045 - Mảnh Bí 3
+900046 - Con Mắt
+900047 - Khúc Xương
+900048 - Xác Dơi
+900049 - Súp Bí Hắc Ám
+900050 - Gạo Nếp
+900051 - Đậu Xanh
+900052 - Thịt Heo
+900053 - Lá Dong
+900054 - Mâm Vàng
+900055 - Sơn Tinh
+900056 - Thủy Tinh
+900057 - Quà của Mị Nương
+900058 - Mâm Lễ Vật
+900059 - Giấy Màu
+900060 - Khung Tre
+900061 - Cuộn Dây
+900062 - Con Diều
+900063 - Con Cua
+900064 - Cá Bảy Màu
+900065 - Cá Diêu Hồng
+900066 - Vỏ Ốc
+900067 - Xô Hải Sản
+900068 - Nến
+900069 - Lời Chúc
+900070 - Lồng Đèn
+900071 - Đèn Hoa Đăng
+900072 - Trứng Vịt Muối
+900073 - Gà Quay
+900074 - Quả Hồng Đào
+900075 - Hộp Bánh Trung Thu
+900076 - Trang Giấy Trắng
+900077 - Bút Chì
+900078 - Cục Tẩy
+900079 - Điểm 10
+900080 - Bó Hoa
+900081 - Thiệp Lời Chúc
+900082 - Cuốn Sổ Tay
+900083 - Bút Mực
+900084 - Hộp Quà 20/11
